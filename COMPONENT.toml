@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-databricks"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Tools Databricks - Interactive notebook cell execution environment"
 upstream = []
