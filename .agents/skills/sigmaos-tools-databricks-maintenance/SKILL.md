@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-databricks-maintenance
-description: Maintain SigmaOS-tools-databricks (system): SigmaOS Tools Databricks - Interactive notebook cell execution environment
+description: "Maintain SigmaOS-tools-databricks (system): SigmaOS Tools Databricks - Interactive notebook cell execution environment"
 ---
 
 # SigmaOS-tools-databricks Maintenance & Parity Skill
