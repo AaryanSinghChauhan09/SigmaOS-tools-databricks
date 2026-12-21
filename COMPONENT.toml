@@ -7,7 +7,7 @@ description = "SigmaOS Tools Databricks - Interactive notebook cell execution en
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-databricks"]
 depends_on = []
 
 [maturity]
