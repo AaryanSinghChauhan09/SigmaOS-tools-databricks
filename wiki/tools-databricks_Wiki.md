@@ -4,7 +4,7 @@ SigmaOS Tools Databricks - Interactive notebook cell execution environment
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-databricks`
 - **Maturity:** Implemented
 - **Language:** rust
 
