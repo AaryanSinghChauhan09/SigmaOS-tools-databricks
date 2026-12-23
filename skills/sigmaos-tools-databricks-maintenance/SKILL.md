@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-databricks` code, tests, manife
 |-------|-------|
 | **Name** | `SigmaOS-tools-databricks` |
 | **Kebab** | `tools-databricks` |
-| **Description** | SigmaOS Tools Databricks - Interactive notebook cell execution environment |
+| **Description** | Interactive notebook cell execution environment |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

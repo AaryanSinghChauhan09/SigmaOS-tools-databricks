@@ -1,6 +1,6 @@
 # SigmaOS-tools-databricks Component Wiki
 
-SigmaOS Tools Databricks - Interactive notebook cell execution environment
+Interactive notebook cell execution environment
 
 ## Component contract
 

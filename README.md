@@ -1,6 +1,6 @@
 # SigmaOS-tools-databricks
 
-- **Description:** SigmaOS Tools Databricks - Interactive notebook cell execution environment
+- **Description:** Interactive notebook cell execution environment
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~259 non-empty LOC
 - **Tests:** `tests/` present

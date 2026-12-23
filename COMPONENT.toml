@@ -3,7 +3,7 @@ name = "SigmaOS-tools-databricks"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools Databricks - Interactive notebook cell execution environment"
+description = "Interactive notebook cell execution environment"
 license = "GPL-3.0-or-later"
 upstream = []
 
